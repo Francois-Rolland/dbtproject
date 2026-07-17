@@ -1,0 +1,10 @@
+
+# Python artifacts
+__pycache__/
+
+# Virtualenvs
+.envdbt/
+
+.pgpass
+aws/
+setup.sh
